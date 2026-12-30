@@ -1,0 +1,2 @@
+Simpan hasil rekaman Google AI Studio di folder ini.
+Nama berkas: bab_tokoh_nomor, contoh b1_imas_01.wav

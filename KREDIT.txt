@@ -1,0 +1,14 @@
+SUMBER BAHAN GRATIS DI GAME INI
+
+Peta        : (c) OpenStreetMap contributors (ODbL). Tulisan ini wajib tetap ada di game.
+Karakter    : tubuh, kulit, rambut, baju dari MakeHuman, lisensi CC0. Diambil lewat paket npm ara3d-data 1.4.0 dan MPFB2.
+Gerakan     : The data used in this project was obtained from mocap.cs.cmu.edu.
+              The database was created with funding from NSF EIA-0196217.
+              Boleh dipakai di game komersial, tetapi data geraknya tidak boleh dijual terpisah.
+Tekstur     : rumput, tanah, kayu, kulit pohon dari Poly Haven, lisensi CC0. Diambil lewat paket npm aframe-enviropacks 0.10.0.
+Kendaraan   : model buatan sendiri, bukan produk atau merek asli.
+Musik       : "Pizzicato Flow" oleh VitMatNotes (siang) dan "Fading Ink (Zen Lofi)" oleh Turning_Pages (malam, dibuat dengan AI).
+              Dari Pixabay, Pixabay Content License. Saat diunduh 30 Desember 2026 keduanya tidak bertanda Content ID.
+Perabot     : kasur, TV, kulkas, jajanan warung buatan sendiri, tanpa merek asli.
+Suara tokoh : DRAF dari ElevenLabs paket gratis (elevenlabs.io). Hanya untuk uji coba, bukan untuk rilis berbayar atau beriklan.
+              Ganti dengan rekaman final sebelum iklan dipasang.
